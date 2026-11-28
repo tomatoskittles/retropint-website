@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RetroPint — Authentic Cartridges &amp; FPGA Retro Gaming Streams</title>
+  <meta name="description" content="Grab a pint and let's play some retro games! Authentic cartridges on Analogue 3D, Analogue Duo, Analogue Pocket, and Atari 2600+ — live on YouTube every Wednesday &amp; Sunday.">
+  <meta property="og:title" content="RetroPint — Retro Gaming Livestreams">
+  <meta property="og:description" content="Grab a pint and let's play some retro games! Authentic cartridges &amp; Analogue FPGA consoles live on YouTube.">
+  <meta property="og:image" content="assets/logo/retro_pint_logo_500k.png">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/png" href="assets/logo/retro_pint_logo_500k.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Press+Start+2P&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="RetroPint Home">
+        <img src="assets/logo/retro_pint_logo_500k.png" alt="RetroPint Logo" class="brand-logo" width="44" height="52">
+        <span class="brand-text">
+          <span class="brand-name">Retro<span class="accent">Pint</span></span>
+          <span class="brand-sub">Cartridges &amp; FPGA</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="#schedule" class="nav-link">Schedule</a></li>
+          <li><a href="#hardware" class="nav-link">Hardware</a></li>
+          <li><a href="#watch" class="nav-link">Watch</a></li>
+          <li><a href="#community" class="nav-link">Community</a></li>
+        </ul>
+        <a href="https://www.youtube.com/@retropint" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm nav-cta">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          YouTube
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="pixel-badge">
+            <span class="live-dot" aria-hidden="true"></span>
+            AUTHENTIC CARTRIDGES &bull; FPGA HARDWARE
+          </div>
+          <h1 class="hero-title">Grab a Pint &amp; Let&rsquo;s Play Some <span class="text-gradient">Retro Games</span></h1>
+          <p class="hero-lead">
+            Pull up a stool in the CRT lounge. RetroPint streams classic games using
+            <strong>real cartridges</strong> and precision <strong>Analogue FPGA consoles</strong>
+            every Wednesday &amp; Sunday on YouTube.
+          </p>
+          <p class="hero-partner">
+            Official Streamer of the
+            <a href="https://www.facebook.com/groups/1007649977807274" target="_blank" rel="noopener noreferrer">Analogue 3D Facebook Group</a>.
+          </p>
+
+          <div class="hero-actions">
+            <a href="https://www.youtube.com/@retropint" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+              Watch on YouTube
+            </a>
+            <a href="https://discord.gg/wwVY7dHk9N" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-lg">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>
+              Join Discord
+            </a>
+          </div>
+
+          <div class="hero-stats" aria-label="Channel highlights">
+            <div class="stat-pill">
+              <span class="stat-value">100%</span>
+              <span class="stat-label">Real Carts &amp; FPGA</span>
+            </div>
+            <div class="stat-pill">
+              <span class="stat-value">12+</span>
+              <span class="stat-label">Classic Systems</span>
+            </div>
+            <div class="stat-pill">
+              <span class="stat-value">Wed &amp; Sun</span>
+              <span class="stat-label">Live Streams</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="logo-stage">
+            <div class="crt-ring" aria-hidden="true"></div>
+            <img
+              src="assets/logo/retro_pint_logo_500k.png"
+              srcset="assets/logo/retro_pint_logo_500k.png 1x, assets/logo/retro_pint_logo_1024.png 2x"
+              alt="RetroPint frothy beer pint with a vintage CRT television inside"
+              class="hero-logo"
+              width="360"
+              height="430"
+            >
+          </div>
+        </div>
+      </div>
+
+      <!-- Classic Sprite Parade Strip -->
+      <div class="container">
+        <div class="sprite-strip" aria-label="Classic retro game sprites">
+          <div class="sprite-chip" title="Game Boy Charmander">
+            <img src="assets/images/Charmander_large.png" alt="Pixel art Charmander sprite" class="pixel-art">
+          </div>
+          <div class="sprite-chip" title="Game Boy Samus">
+            <img src="assets/images/Samus_large.png" alt="Pixel art Samus sprite" class="pixel-art">
+          </div>
+          <div class="sprite-chip sprite-chip-color" title="Game Gear Sonic">
+            <img src="assets/images/Sonic2.png" alt="Pixel art Sonic sprite" class="pixel-art">
+          </div>
+          <div class="sprite-chip" title="Super Mario Land Ship">
+            <img src="assets/images/Mario_Land_Ship_large.png" alt="Pixel art Mario Land Ship sprite" class="pixel-art">
+          </div>
+          <div class="sprite-chip" title="Game Boy Yoshi">
+            <img src="assets/images/yoshi_large.png" alt="Pixel art Yoshi sprite" class="pixel-art">
+          </div>
+          <div class="sprite-chip" title="Wario Land">
+            <img src="assets/images/wario_cross_armed_large.png" alt="Pixel art Wario sprite" class="pixel-art">
+          </div>
+          <div class="sprite-chip" title="Donkey Kong Land">
+            <img src="assets/images/DonkeyKongLand_large.png" alt="Pixel art Donkey Kong Land sprite" class="pixel-art">
+          </div>
+          <div class="sprite-chip" title="Mario & Daisy">
+            <img src="assets/images/mario_daisy_large.png" alt="Pixel art Mario and Daisy sprite" class="pixel-art">
+          </div>
+          <div class="sprite-chip sprite-chip-color" title="Shinobi">
+            <img src="assets/images/shinobi_hurt.png" alt="Pixel art Shinobi sprite" class="pixel-art">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stream Schedule Section -->
+    <section class="section" id="schedule">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">ON TAP EVERY WEEK</span>
+          <h2 class="section-title">Livestream Schedule</h2>
+          <p class="section-desc">
+            Two regular sessions every week on YouTube &mdash; a cozy ongoing playthrough mid-week and a laid-back variety hangout on Sundays.
+          </p>
+        </div>
+
+        <div class="schedule-grid">
+          <article class="schedule-card" data-stream-day="3" data-stream-hour="20" data-stream-minute="0">
+            <div class="schedule-card-top">
+              <span class="day-badge">WEDNESDAYS</span>
+              <span class="stream-type">Ongoing Series</span>
+            </div>
+            <h3 class="schedule-title">Weekly Playthrough Series</h3>
+            <p class="schedule-time">
+              <strong>8:00 PM EDT</strong> (GMT-4) &bull; <strong>12:00 AM GMT</strong>
+            </p>
+            <p class="local-time" data-local-time-for="wed">Checking your local time&hellip;</p>
+            <p class="schedule-body">
+              A weekly ongoing series where we pick a classic retro title, pop in the cartridge, and play through it together week by week &mdash; from RPGs like <em>Paper Mario</em> to unforgettable retro adventures.
+            </p>
+            <div class="schedule-footer">
+              <span class="next-badge" data-next-for="wed">Weekly on YouTube</span>
+              <a href="https://www.youtube.com/@retropint/streams" target="_blank" rel="noopener noreferrer" class="text-link">View past streams &rarr;</a>
+            </div>
+          </article>
+
+          <article class="schedule-card schedule-card-featured" data-stream-day="0" data-stream-hour="14" data-stream-minute="0">
+            <div class="schedule-card-top">
+              <span class="day-badge">SUNDAYS</span>
+              <span class="stream-type">Variety &amp; Hardware</span>
+            </div>
+            <h3 class="schedule-title">Sunday Variety &amp; N64 Hangout</h3>
+            <p class="schedule-time">
+              <strong>2:00 PM EDT</strong> (GMT-4) &bull; <strong>6:00 PM GMT</strong>
+            </p>
+            <p class="local-time" data-local-time-for="sun">Checking your local time&hellip;</p>
+            <p class="schedule-body">
+              A relaxed Sunday variety stream featuring select Nintendo 64 games on the Analogue 3D, controller testing, new firmware deep-dives, four-player classics, and live viewer requests.
+            </p>
+            <div class="schedule-footer">
+              <span class="next-badge" data-next-for="sun">Weekly on YouTube</span>
+              <a href="https://www.youtube.com/@retropint/streams" target="_blank" rel="noopener noreferrer" class="text-link">Catch the replays &rarr;</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="partner-banner">
+          <div class="partner-banner-copy">
+            <span class="partner-kicker">COMMUNITY PARTNER</span>
+            <h3>Official Streamer of the ANALOGUE 3D Facebook Group</h3>
+            <p>Join fellow Analogue 3D enthusiasts for firmware discussions, cartridge library tips, controller tests, and live stream announcements.</p>
+          </div>
+          <a href="https://www.facebook.com/groups/1007649977807274" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            Join the Facebook Group
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hardware & Consoles Section -->
+    <section class="section section-alt" id="hardware">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">AUTHENTIC CARTRIDGES &bull; ZERO EMULATION COMPROMISE</span>
+          <h2 class="section-title">The Console &amp; FPGA Lineup</h2>
+          <p class="section-desc">
+            Every stream is powered by original game cartridges running on hardware-accurate Analogue FPGA systems and classic retro hardware.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filter hardware lineup">
+          <button class="filter-btn is-active" type="button" role="tab" aria-selected="true" data-filter="all">All Hardware (6)</button>
+          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="active">Currently Streaming (4)</button>
+          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="upcoming">Upcoming / On Deck (2)</button>
+        </div>
+
+        <div class="hardware-grid" id="hardware-grid">
+          <!-- Analogue 3D -->
+          <article class="hw-card" data-status="active">
+            <div class="hw-card-head">
+              <span class="status-pill status-active">Streaming Now</span>
+              <span class="hw-maker">Analogue FPGA</span>
+            </div>
+            <h3 class="hw-title">Analogue 3D</h3>
+            <p class="hw-desc">
+              A 4K hardware-accurate FPGA reimagining of the Nintendo 64 &mdash; the star of our Sunday variety streams, firmware tests, and weekly playthroughs.
+            </p>
+            <div class="system-tags">
+              <span class="sys-tag">Nintendo 64 (N64)</span>
+            </div>
+          </article>
+
+          <!-- Analogue Duo -->
+          <article class="hw-card" data-status="active">
+            <div class="hw-card-head">
+              <span class="status-pill status-active">Streaming Now</span>
+              <span class="hw-maker">Analogue FPGA</span>
+            </div>
+            <h3 class="hw-title">Analogue Duo</h3>
+            <p class="hw-desc">
+              All-in-one FPGA tribute to NEC&rsquo;s 16-bit legends, bringing crisp HuCard and CD-ROM&sup2; classics directly from original physical media.
+            </p>
+            <div class="system-tags">
+              <span class="sys-tag">TurboGrafx-16</span>
+              <span class="sys-tag">PC Engine</span>
+            </div>
+          </article>
+
+          <!-- Analogue Pocket -->
+          <article class="hw-card hw-card-wide" data-status="active">
+            <div class="hw-card-content">
+              <div class="hw-card-head">
+                <span class="status-pill status-active">Streaming Now</span>
+                <span class="hw-maker">Analogue FPGA + Dock &amp; Adapters</span>
+              </div>
+              <h3 class="hw-title">Analogue Pocket</h3>
+              <p class="hw-desc">
+                Docked for razor-sharp HDMI streaming with the full Analogue Cartridge Adapter set &mdash; playing authentic handheld cartridges across seven classic portable libraries.
+              </p>
+              <div class="system-tags">
+                <span class="sys-tag">Game Boy</span>
+                <span class="sys-tag">Game Boy Color</span>
+                <span class="sys-tag">Game Boy Advance</span>
+                <span class="sys-tag">Game Gear</span>
+                <span class="sys-tag">Atari Lynx</span>
+                <span class="sys-tag">Neo Geo Pocket</span>
+                <span class="sys-tag">Neo Geo Pocket Color</span>
+              </div>
+            </div>
+            <div class="hw-card-media">
+              <img src="assets/images/pocket_docked.png" alt="Analogue Pocket seated in its black HDMI Dock" loading="lazy">
+            </div>
+          </article>
+
+          <!-- Atari 2600+ -->
+          <article class="hw-card" data-status="active">
+            <div class="hw-card-head">
+              <span class="status-pill status-active">Streaming Now</span>
+              <span class="hw-maker">Classic Cartridge Hardware</span>
+            </div>
+            <h3 class="hw-title">Atari 2600+</h3>
+            <p class="hw-desc">
+              Taking it all the way back to the woodgrain living-room era with original Atari cartridges and pure arcade high-score chasing.
+            </p>
+            <div class="system-tags">
+              <span class="sys-tag">Atari 2600</span>
+              <span class="sys-tag">Atari 7800</span>
+            </div>
+          </article>
+
+          <!-- Upcoming: Analogue Super NT+ -->
+          <article class="hw-card hw-card-upcoming" data-status="upcoming">
+            <div class="hw-card-head">
+              <span class="status-pill status-upcoming">Upcoming</span>
+              <span class="hw-maker">Analogue FPGA</span>
+            </div>
+            <h3 class="hw-title">Analogue Super NT+</h3>
+            <p class="hw-desc">
+              On deck for the RetroPint shelf &mdash; bringing authentic 16-bit Super Nintendo cartridges to future streams with pixel-perfect FPGA fidelity.
+            </p>
+            <div class="system-tags">
+              <span class="sys-tag">Super Nintendo (SNES)</span>
+            </div>
+          </article>
+
+          <!-- Upcoming / Delayed: Neo Geo AES+ -->
+          <article class="hw-card hw-card-upcoming" data-status="upcoming">
+            <div class="hw-card-head">
+              <span class="status-pill status-delayed">Upcoming &bull; Delayed</span>
+              <span class="hw-maker">FPGA Arcade Hardware</span>
+            </div>
+            <h3 class="hw-title">Neo Geo AES+</h3>
+            <p class="hw-desc">
+              Delayed, but firmly on the radar &mdash; ready to bring true arcade-at-home SNK Neo Geo cartridges into the RetroPint rotation when it lands.
+            </p>
+            <div class="system-tags">
+              <span class="sys-tag">Neo Geo AES</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Hardware & Adapter Gallery Strip -->
+        <div class="gear-showcase">
+          <figure class="gear-item">
+            <div class="gear-img-wrap">
+              <img src="assets/images/pockets.png" alt="Black and white Analogue Pocket handheld consoles" loading="lazy">
+            </div>
+            <figcaption>Analogue Pocket &mdash; Portable FPGA Precision</figcaption>
+          </figure>
+          <figure class="gear-item">
+            <div class="gear-img-wrap">
+              <img src="assets/images/adapters_horizontal.png" alt="Analogue Pocket Cartridge Adapters for Game Gear, Atari Lynx, and Neo Geo Pocket" loading="lazy">
+            </div>
+            <figcaption>Cartridge Adapters &mdash; NGPC, Lynx &amp; Game Gear</figcaption>
+          </figure>
+          <figure class="gear-item">
+            <div class="gear-img-wrap">
+              <img src="assets/images/AtariLynx1.png" alt="Atari Lynx retro handheld console" loading="lazy">
+            </div>
+            <figcaption>Atari Lynx Classics via Authentic Cartridges</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Watch / Featured Streams Section -->
+    <section class="section" id="watch">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">TUNE IN TO CHANNEL 3</span>
+          <h2 class="section-title">Featured Streams &amp; Videos</h2>
+          <p class="section-desc">
+            Watch recent Analogue 3D livestreams, firmware tests, and weekly playthroughs right here &mdash; or browse the full archive on YouTube.
+          </p>
+        </div>
+
+        <div class="watch-layout">
+          <!-- Retro CRT TV Frame -->
+          <div class="crt-cabinet">
+            <div class="crt-bezel">
+              <div class="video-frame">
+                <iframe
+                  id="yt-player"
+                  src="https://www.youtube.com/embed/f2UVM6ra8lw?rel=0"
+                  title="RetroPint Featured YouTube Stream"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen
+                  loading="lazy"
+                ></iframe>
+              </div>
+            </div>
+            <div class="crt-panel">
+              <div class="crt-now-playing">
+                <span class="crt-label">NOW TUNED TO</span>
+                <span class="crt-title" id="now-playing-title">Analogue 3D - Four Player Fun - Gauntlet Legends</span>
+              </div>
+              <div class="crt-dials" aria-hidden="true">
+                <span class="dial"></span>
+                <span class="dial"></span>
+                <span class="power-led"></span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Video Selector Playlist -->
+          <div class="playlist-panel">
+            <h3 class="playlist-heading">Select a Stream</h3>
+            <div class="playlist-list" role="list">
+              <button
+                type="button"
+                class="playlist-item is-active"
+                data-video-id="f2UVM6ra8lw"
+                data-video-title="Analogue 3D - Four Player Fun - Gauntlet Legends"
+              >
+                <span class="pl-tag">Variety</span>
+                <span class="pl-title">Analogue 3D &mdash; Four Player Fun: Gauntlet Legends</span>
+              </button>
+
+              <button
+                type="button"
+                class="playlist-item"
+                data-video-id="VKP7NjrWtGw"
+                data-video-title="Analogue 3D - Casual Gaming - Mickey's Speedway USA & Mario Party 3"
+              >
+                <span class="pl-tag">N64</span>
+                <span class="pl-title">Mickey&rsquo;s Speedway USA &amp; Mario Party 3</span>
+              </button>
+
+              <button
+                type="button"
+                class="playlist-item"
+                data-video-id="s3WLOlIItp8"
+                data-video-title="Analogue 3D - Casual Livestream - Road Rash 64"
+              >
+                <span class="pl-tag">Livestream</span>
+                <span class="pl-title">Analogue 3D Casual Livestream &mdash; Road Rash 64</span>
+              </button>
+
+              <button
+                type="button"
+                class="playlist-item"
+                data-video-id="BxbULHY5qGo"
+                data-video-title="ANALOGUE 3D - Casual Livestream - Firmware 1.3.0 Testing"
+              >
+                <span class="pl-tag">Firmware</span>
+                <span class="pl-title">Analogue 3D &mdash; Firmware 1.3.0 Testing</span>
+              </button>
+
+              <button
+                type="button"
+                class="playlist-item"
+                data-video-id="SrDCQJiG-Uo"
+                data-video-title="Analogue 3D - Paper Mario - Series Livestream - Part 8"
+              >
+                <span class="pl-tag">Wed Series</span>
+                <span class="pl-title">Paper Mario Series Livestream &mdash; Part 8</span>
+              </button>
+
+              <button
+                type="button"
+                class="playlist-item"
+                data-playlist-id="UUICxIxjovmfvtjjeEocrfCQ"
+                data-video-title="RetroPint — Latest YouTube Uploads"
+              >
+                <span class="pl-tag pl-tag-live">Auto-Updated</span>
+                <span class="pl-title">All Latest Uploads Playlist</span>
+              </button>
+            </div>
+
+            <div class="playlist-cta">
+              <a href="https://www.youtube.com/@retropint" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block">
+                Visit @retropint on YouTube
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Community & Socials Section -->
+    <section class="section section-alt" id="community">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">PULL UP A CHAIR</span>
+          <h2 class="section-title">Connect &amp; Hang Out</h2>
+          <p class="section-desc">
+            Follow RetroPint across socials for go-live alerts, cartridge pickups, Analogue FPGA updates, and post-stream chat.
+          </p>
+        </div>
+
+        <div class="social-grid">
+          <a href="https://www.youtube.com/@retropint" target="_blank" rel="noopener noreferrer" class="social-card social-youtube">
+            <div class="social-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path fill="currentColor" d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+            </div>
+            <div class="social-info">
+              <h3>YouTube</h3>
+              <p>@retropint &bull; Primary streams &amp; tutorials</p>
+            </div>
+            <span class="social-arrow" aria-hidden="true">&nearr;</span>
+          </a>
+
+          <a href="https://discord.gg/wwVY7dHk9N" target="_blank" rel="noopener noreferrer" class="social-card social-discord">
+            <div class="social-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path fill="currentColor" d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>
+            </div>
+            <div class="social-info">
+              <h3>Discord</h3>
+              <p>Join the pub chat &amp; request games</p>
+            </div>
+            <span class="social-arrow" aria-hidden="true">&nearr;</span>
+          </a>
+
+          <a href="https://www.facebook.com/RetroPint/" target="_blank" rel="noopener noreferrer" class="social-card social-facebook">
+            <div class="social-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path fill="currentColor" d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </div>
+            <div class="social-info">
+              <h3>Facebook Page</h3>
+              <p>RetroPint &bull; Updates &amp; highlights</p>
+            </div>
+            <span class="social-arrow" aria-hidden="true">&nearr;</span>
+          </a>
+
+          <a href="https://www.facebook.com/groups/1007649977807274" target="_blank" rel="noopener noreferrer" class="social-card social-facebook">
+            <div class="social-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-3.5 7.5a2 2 0 1 1 4 0 2 2 0 0 1-4 0zm7 0a2 2 0 1 1 4 0 2 2 0 0 1-4 0zm-9.2 6.8c.6-2 2.4-3.3 4.7-3.3h2c2.3 0 4.1 1.3 4.7 3.3A7.96 7.96 0 0 1 12 20a7.96 7.96 0 0 1-5.7-3.7z"/></svg>
+            </div>
+            <div class="social-info">
+              <h3>Analogue 3D FB Group</h3>
+              <p>Official Streamer community hub</p>
+            </div>
+            <span class="social-arrow" aria-hidden="true">&nearr;</span>
+          </a>
+
+          <a href="https://twitch.tv/retropint" target="_blank" rel="noopener noreferrer" class="social-card social-twitch">
+            <div class="social-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path fill="currentColor" d="M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0L1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143l-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714Z"/></svg>
+            </div>
+            <div class="social-info">
+              <h3>Twitch</h3>
+              <p>twitch.tv/retropint</p>
+            </div>
+            <span class="social-arrow" aria-hidden="true">&nearr;</span>
+          </a>
+
+          <a href="https://www.instagram.com/retropint/" target="_blank" rel="noopener noreferrer" class="social-card social-instagram">
+            <div class="social-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </div>
+            <div class="social-info">
+              <h3>Instagram</h3>
+              <p>@retropint &bull; Carts &amp; hardware shots</p>
+            </div>
+            <span class="social-arrow" aria-hidden="true">&nearr;</span>
+          </a>
+
+          <a href="https://twitter.com/RetroPint" target="_blank" rel="noopener noreferrer" class="social-card social-twitter">
+            <div class="social-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </div>
+            <div class="social-info">
+              <h3>X / Twitter</h3>
+              <p>@RetroPint &bull; Go-live alerts &amp; chat</p>
+            </div>
+            <span class="social-arrow" aria-hidden="true">&nearr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo/retro_pint_logo_500k.png" alt="RetroPint Logo" width="38" height="45">
+        <div>
+          <strong>RetroPint</strong>
+          <p>Grab a pint and let&rsquo;s play some retro games!</p>
+        </div>
+      </div>
+
+      <div class="footer-sprites" aria-hidden="true">
+        <img src="assets/images/Simba_large.png" alt="" class="pixel-art">
+        <img src="assets/images/croc_right_large.png" alt="" class="pixel-art">
+      </div>
+
+      <p class="footer-copy">
+        &copy; <span id="year">2026</span> RetroPint. Authentic cartridges &amp; FPGA gaming.
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
