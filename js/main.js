@@ -7,6 +7,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initLocalScheduleTimes();
   initHardwareFilter();
   initVideoSwitcher();
+  initYouTubePosts();
   initFooterYear();
 });
 
@@ -148,6 +149,127 @@ function initVideoSwitcher() {
       }
     });
   });
+}
+
+/**
+ * Load and render latest YouTube channel posts from data/posts.json
+ */
+async function initYouTubePosts() {
+  const grid = document.getElementById('posts-grid');
+  if (!grid) return;
+
+  try {
+    const response = await fetch('data/posts.json', { cache: 'no-cache' });
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    const data = await response.json();
+    const posts = Array.isArray(data.posts) ? data.posts : [];
+
+    if (!posts.length) {
+      renderPostsFallback(grid);
+      return;
+    }
+
+    grid.textContent = '';
+    posts.forEach((post) => {
+      grid.appendChild(createPostCard(post));
+    });
+  } catch (err) {
+    renderPostsFallback(grid);
+  }
+}
+
+function createPostCard(post) {
+  const card = document.createElement('article');
+  card.className = 'post-card';
+
+  if (post.image) {
+    const mediaLink = document.createElement('a');
+    mediaLink.className = 'post-media';
+    mediaLink.href = post.url || 'https://www.youtube.com/@retropint/posts';
+    mediaLink.target = '_blank';
+    mediaLink.rel = 'noopener noreferrer';
+
+    const img = document.createElement('img');
+    img.src = post.image;
+    img.alt = post.videoTitle || 'RetroPint YouTube channel post attachment';
+    img.loading = 'lazy';
+    img.referrerPolicy = 'no-referrer';
+    mediaLink.appendChild(img);
+
+    if (post.imageCount > 1) {
+      const badge = document.createElement('span');
+      badge.className = 'post-media-badge';
+      badge.textContent = `${post.imageCount} photos`;
+      mediaLink.appendChild(badge);
+    }
+
+    card.appendChild(mediaLink);
+  }
+
+  const body = document.createElement('div');
+  body.className = 'post-body';
+
+  const meta = document.createElement('div');
+  meta.className = 'post-meta';
+
+  const dateEl = document.createElement('span');
+  dateEl.className = 'post-date';
+  dateEl.textContent = post.published || 'Recent Post';
+  meta.appendChild(dateEl);
+
+  if (post.likes) {
+    const likesEl = document.createElement('span');
+    likesEl.textContent = `♥ ${post.likes}`;
+    meta.appendChild(likesEl);
+  }
+  body.appendChild(meta);
+
+  if (post.text) {
+    const textEl = document.createElement('p');
+    textEl.className = 'post-text';
+    textEl.textContent = post.text;
+    body.appendChild(textEl);
+  }
+
+  if (Array.isArray(post.pollOptions) && post.pollOptions.length) {
+    const pollList = document.createElement('ul');
+    pollList.className = 'post-poll';
+    post.pollOptions.forEach((opt) => {
+      const li = document.createElement('li');
+      li.textContent = opt;
+      pollList.appendChild(li);
+    });
+    body.appendChild(pollList);
+  }
+
+  const footer = document.createElement('div');
+  footer.className = 'post-footer';
+
+  const link = document.createElement('a');
+  link.className = 'text-link';
+  link.href = post.url || 'https://www.youtube.com/@retropint/posts';
+  link.target = '_blank';
+  link.rel = 'noopener noreferrer';
+  link.textContent = 'View post on YouTube →';
+  footer.appendChild(link);
+
+  body.appendChild(footer);
+  card.appendChild(body);
+  return card;
+}
+
+function renderPostsFallback(grid) {
+  grid.textContent = '';
+  const p = document.createElement('p');
+  p.className = 'posts-status';
+  p.append('Check out the latest cartridge pickups and updates on the ');
+  const a = document.createElement('a');
+  a.href = 'https://www.youtube.com/@retropint/posts';
+  a.target = '_blank';
+  a.rel = 'noopener noreferrer';
+  a.textContent = 'RetroPint YouTube Posts tab →';
+  p.appendChild(a);
+  grid.appendChild(p);
 }
 
 /**
