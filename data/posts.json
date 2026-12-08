@@ -1,11 +1,22 @@
 {
   "channelUrl": "https://www.youtube.com/@retropint/posts",
-  "updatedAt": "2026-12-08T01:10:14Z",
+  "updatedAt": "2026-12-08T23:00:10Z",
   "posts": [
+    {
+      "id": "UgkxSfdS10CKh9ebc7qh_Q0SbOZtNBNPcY6Y",
+      "url": "https://www.youtube.com/post/UgkxSfdS10CKh9ebc7qh_Q0SbOZtNBNPcY6Y",
+      "published": "3 hours ago",
+      "text": "The Super NT+ ships Dec 14th - Dec 19th. Don't forget that it runs Super Famicom Import games, too. Let's go!",
+      "image": "https://yt3.ggpht.com/26Y2yJw7LchWstNvdvhJpn8W5QlOBr7sVSKajICXlTaJxYeN7SxMJoCEfd-GGUW4j_VqStBLnmub=s640-c-fcrop64=1,00001fe4ffffe01b-rw-nd-v1",
+      "imageCount": 1,
+      "videoTitle": "",
+      "pollOptions": [],
+      "likes": ""
+    },
     {
       "id": "UgkxP92ZgmZYo6kIhwRbEgHaq6T1sJKONk0T",
       "url": "https://www.youtube.com/post/UgkxP92ZgmZYo6kIhwRbEgHaq6T1sJKONk0T",
-      "published": "1 day ago",
+      "published": "2 days ago",
       "text": "One of my goals for SNES is to acquire each of the games I had as a kid. I only had 12 or so. These were the last two I wanted to get. Score!",
       "image": "https://yt3.ggpht.com/AkpgDtkpaE4RO3n8H3FIau44GfvVrFfOhJVAtsLqmmiHMSP78fAaIcmAmGsGDJ5h6IppsIf7omsJpg=s640-c-fcrop64=1,1fe40000e01bffff-rw-nd-v1",
       "imageCount": 1,
@@ -34,17 +45,6 @@
       "videoTitle": "",
       "pollOptions": [],
       "likes": "1"
-    },
-    {
-      "id": "Ugkx2X_PeF6_6qHW5JwyfKEw5f68Ye-ErHYN",
-      "url": "https://www.youtube.com/post/Ugkx2X_PeF6_6qHW5JwyfKEw5f68Ye-ErHYN",
-      "published": "3 months ago",
-      "text": "I just picked this up for my collection. It's in really decent condition, and comes with the little newspapers.",
-      "image": "https://yt3.ggpht.com/q0jZxIIVBY-uKM2U1voBIBZ6vAVQCYKy_mLX-fsarlSFrqtx94HrpETd1UHOGmTot7vWlx0zUTnlPmg=s640-c-fcrop64=1,00001fe4ffffe01b-rw-nd-v1",
-      "imageCount": 1,
-      "videoTitle": "",
-      "pollOptions": [],
-      "likes": "2"
     }
   ]
 }
