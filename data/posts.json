@@ -1,11 +1,22 @@
 {
   "channelUrl": "https://www.youtube.com/@retropint/posts",
-  "updatedAt": "2026-12-14T03:08:44Z",
+  "updatedAt": "2026-12-15T09:24:07Z",
   "posts": [
+    {
+      "id": "Ugkx5N6k9m6y1aHT8Y0DbGM47nzDnemYIR4T",
+      "url": "https://www.youtube.com/post/Ugkx5N6k9m6y1aHT8Y0DbGM47nzDnemYIR4T",
+      "published": "13 hours ago",
+      "text": "Shipping emails for the Super NT+ and Mega SG+ are arriving. Check your inboxes!",
+      "image": "https://yt3.ggpht.com/YtilElQsf_YmEOqi-TmFW0GnOTPXFG4zU8k_vv1JPoA-Z_ACU26zBeLde2_qZCE8gZXyujL_vkrumw=s640-c-fcrop64=1,27ad0000d852ffff-rw-nd-v1",
+      "imageCount": 1,
+      "videoTitle": "",
+      "pollOptions": [],
+      "likes": "2"
+    },
     {
       "id": "UgkxSfdS10CKh9ebc7qh_Q0SbOZtNBNPcY6Y",
       "url": "https://www.youtube.com/post/UgkxSfdS10CKh9ebc7qh_Q0SbOZtNBNPcY6Y",
-      "published": "5 days ago",
+      "published": "6 days ago",
       "text": "The Super NT+ ships Dec 14th - Dec 19th. Don't forget that it runs Super Famicom Import games, too. Let's go!",
       "image": "https://yt3.ggpht.com/26Y2yJw7LchWstNvdvhJpn8W5QlOBr7sVSKajICXlTaJxYeN7SxMJoCEfd-GGUW4j_VqStBLnmub=s640-c-fcrop64=1,00001fe4ffffe01b-rw-nd-v1",
       "imageCount": 1,
@@ -16,7 +27,7 @@
     {
       "id": "UgkxP92ZgmZYo6kIhwRbEgHaq6T1sJKONk0T",
       "url": "https://www.youtube.com/post/UgkxP92ZgmZYo6kIhwRbEgHaq6T1sJKONk0T",
-      "published": "7 days ago",
+      "published": "8 days ago",
       "text": "One of my goals for SNES is to acquire each of the games I had as a kid. I only had 12 or so. These were the last two I wanted to get. Score!",
       "image": "https://yt3.ggpht.com/AkpgDtkpaE4RO3n8H3FIau44GfvVrFfOhJVAtsLqmmiHMSP78fAaIcmAmGsGDJ5h6IppsIf7omsJpg=s640-c-fcrop64=1,1fe40000e01bffff-rw-nd-v1",
       "imageCount": 1,
@@ -34,17 +45,6 @@
       "videoTitle": "",
       "pollOptions": [],
       "likes": "2"
-    },
-    {
-      "id": "UgkxVKdQRnRFoWPu9ODeMkBEotSkIvGn3Pr7",
-      "url": "https://www.youtube.com/post/UgkxVKdQRnRFoWPu9ODeMkBEotSkIvGn3Pr7",
-      "published": "1 month ago",
-      "text": "I was fortunate enough to secure a pre-order for an Analogue Super NT+ (Classic Colour). So I decided to stop by a local store and beef up my SNES library a bit. I found a few games I wanted, including this banger for a decent price ❤",
-      "image": "https://yt3.ggpht.com/-RrCjFmbdVWg8tlwHNxbM_FuFEXoYq2_z_WbwNWsaMJnR2UmBSWqg5Az5mcShkw_JWJBk1h7w2fIyLg=s640-c-fcrop64=1,0c3c0000f3c3ffff-rw-nd-v1",
-      "imageCount": 1,
-      "videoTitle": "",
-      "pollOptions": [],
-      "likes": "1"
     }
   ]
 }
