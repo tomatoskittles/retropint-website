@@ -1,11 +1,22 @@
 {
   "channelUrl": "https://www.youtube.com/@retropint/posts",
-  "updatedAt": "2026-12-16T05:31:26Z",
+  "updatedAt": "2026-12-16T20:43:36Z",
   "posts": [
+    {
+      "id": "UgkxImzVIsvJmLlqz9E2I77fkIC_cBwrGCr5",
+      "url": "https://www.youtube.com/post/UgkxImzVIsvJmLlqz9E2I77fkIC_cBwrGCr5",
+      "published": "15 minutes ago",
+      "text": "It's here! The Super NT+ Classic variant.",
+      "image": "https://yt3.ggpht.com/tVyTZQbatwx9BW20HcWQLKTJ9O4_2iBSbJWL9ZKDvZ5iZRJBJFeq-2mb6AKRs5tskgjQs5zrnFtUdg=s640-c-fcrop64=1,21fa0000de05ffff-rw-nd-v1",
+      "imageCount": 1,
+      "videoTitle": "",
+      "pollOptions": [],
+      "likes": ""
+    },
     {
       "id": "Ugkx5N6k9m6y1aHT8Y0DbGM47nzDnemYIR4T",
       "url": "https://www.youtube.com/post/Ugkx5N6k9m6y1aHT8Y0DbGM47nzDnemYIR4T",
-      "published": "1 day ago",
+      "published": "2 days ago",
       "text": "Shipping emails for the Super NT+ and Mega SG+ are arriving. Check your inboxes!",
       "image": "https://yt3.ggpht.com/YtilElQsf_YmEOqi-TmFW0GnOTPXFG4zU8k_vv1JPoA-Z_ACU26zBeLde2_qZCE8gZXyujL_vkrumw=s640-c-fcrop64=1,27ad0000d852ffff-rw-nd-v1",
       "imageCount": 1,
@@ -16,7 +27,7 @@
     {
       "id": "UgkxSfdS10CKh9ebc7qh_Q0SbOZtNBNPcY6Y",
       "url": "https://www.youtube.com/post/UgkxSfdS10CKh9ebc7qh_Q0SbOZtNBNPcY6Y",
-      "published": "7 days ago",
+      "published": "8 days ago",
       "text": "The Super NT+ ships Dec 14th - Dec 19th. Don't forget that it runs Super Famicom Import games, too. Let's go!",
       "image": "https://yt3.ggpht.com/26Y2yJw7LchWstNvdvhJpn8W5QlOBr7sVSKajICXlTaJxYeN7SxMJoCEfd-GGUW4j_VqStBLnmub=s640-c-fcrop64=1,00001fe4ffffe01b-rw-nd-v1",
       "imageCount": 1,
@@ -27,24 +38,13 @@
     {
       "id": "UgkxP92ZgmZYo6kIhwRbEgHaq6T1sJKONk0T",
       "url": "https://www.youtube.com/post/UgkxP92ZgmZYo6kIhwRbEgHaq6T1sJKONk0T",
-      "published": "9 days ago",
+      "published": "10 days ago",
       "text": "One of my goals for SNES is to acquire each of the games I had as a kid. I only had 12 or so. These were the last two I wanted to get. Score!",
       "image": "https://yt3.ggpht.com/AkpgDtkpaE4RO3n8H3FIau44GfvVrFfOhJVAtsLqmmiHMSP78fAaIcmAmGsGDJ5h6IppsIf7omsJpg=s640-c-fcrop64=1,1fe40000e01bffff-rw-nd-v1",
       "imageCount": 1,
       "videoTitle": "",
       "pollOptions": [],
       "likes": "1"
-    },
-    {
-      "id": "UgkxDbT4yXrRhC-w3Ryn8pC3IUt3CzKVBWAh",
-      "url": "https://www.youtube.com/post/UgkxDbT4yXrRhC-w3Ryn8pC3IUt3CzKVBWAh",
-      "published": "1 month ago",
-      "text": "I ordered this 3 days ago. It arrived quite quickly! This is an officially licensed re-release of the most expensive N64 game: ClayFighter Sculptor's Cut. This is a special edition of the game (ClayFighter 63 1/3) that was only available as a rental from Blockbuster. The original cart can go for as high as $2000 CAD as a loose cartridge.\n\nThis is licensed by Interplay (but not Nintendo).\n\nI'm excited to see how it works on the Analogue 3D. Stream incoming!",
-      "image": "https://yt3.ggpht.com/0ma5Elzr_BLl_5No7dnxivXYSlDPM-FRfrFyCiqGpKhA1f-ZKTuUFHsvY3ff6KiuMydrmM182bE4OUs=s640-c-fcrop64=1,00001fe4ffffe01b-rw-nd-v1",
-      "imageCount": 1,
-      "videoTitle": "",
-      "pollOptions": [],
-      "likes": "2"
     }
   ]
 }
