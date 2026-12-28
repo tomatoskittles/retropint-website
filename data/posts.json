@@ -1,11 +1,22 @@
 {
   "channelUrl": "https://www.youtube.com/@retropint/posts",
-  "updatedAt": "2026-12-27T17:44:47Z",
+  "updatedAt": "2026-12-28T21:55:50Z",
   "posts": [
+    {
+      "id": "UgkxgF0bZfeA7Tj6XilDz7vRUyWOGI5TgI__",
+      "url": "https://www.youtube.com/post/UgkxgF0bZfeA7Tj6XilDz7vRUyWOGI5TgI__",
+      "published": "21 hours ago (edited)",
+      "text": "Check out my latest live stream where I tested 9 different controllers with the Super NT+\n\nhttps://www.youtube.com/live/e9BakF-81TE\n\nWorked:\n- 8BitDo SN30 2.4ghz with SNES controller port dongle.\n- 8BitDo SN30 2.4ghz with Analogue Pocket Dock firmware flashed and no dongle.\n- Nintendo Switch Online (NSO) Official SNES Bluetooth controller.\n- 8BitDo SNES30 Bluetooth controller. Really old. This one seemed to have a bit more input lag than the others.\n- 8BitDo M30 Bluetooth (Saturn colour)\n- 8Bitdo Arcade Stick\n\nWorked with issues:\n- 8BitDo M30 (for Genesis Mini) with Analogue Pocket Dock firmware flashed and no dongle. This one did not have an 'R' button mapped.\n\nDid not work:\n- 8BitDo SN30 Pro Wired USB\n- iBuffalo Wired USB SNES style controller",
+      "image": "",
+      "imageCount": 0,
+      "videoTitle": "",
+      "pollOptions": [],
+      "likes": ""
+    },
     {
       "id": "UgkxImzVIsvJmLlqz9E2I77fkIC_cBwrGCr5",
       "url": "https://www.youtube.com/post/UgkxImzVIsvJmLlqz9E2I77fkIC_cBwrGCr5",
-      "published": "10 days ago",
+      "published": "12 days ago",
       "text": "It's here! The Super NT+ Classic variant.",
       "image": "https://yt3.ggpht.com/tVyTZQbatwx9BW20HcWQLKTJ9O4_2iBSbJWL9ZKDvZ5iZRJBJFeq-2mb6AKRs5tskgjQs5zrnFtUdg=s640-c-fcrop64=1,21fa0000de05ffff-rw-nd-v1",
       "imageCount": 1,
@@ -16,7 +27,7 @@
     {
       "id": "Ugkx5N6k9m6y1aHT8Y0DbGM47nzDnemYIR4T",
       "url": "https://www.youtube.com/post/Ugkx5N6k9m6y1aHT8Y0DbGM47nzDnemYIR4T",
-      "published": "12 days ago",
+      "published": "2 weeks ago",
       "text": "Shipping emails for the Super NT+ and Mega SG+ are arriving. Check your inboxes!",
       "image": "https://yt3.ggpht.com/YtilElQsf_YmEOqi-TmFW0GnOTPXFG4zU8k_vv1JPoA-Z_ACU26zBeLde2_qZCE8gZXyujL_vkrumw=s640-c-fcrop64=1,27ad0000d852ffff-rw-nd-v1",
       "imageCount": 1,
@@ -34,17 +45,6 @@
       "videoTitle": "",
       "pollOptions": [],
       "likes": "2"
-    },
-    {
-      "id": "UgkxP92ZgmZYo6kIhwRbEgHaq6T1sJKONk0T",
-      "url": "https://www.youtube.com/post/UgkxP92ZgmZYo6kIhwRbEgHaq6T1sJKONk0T",
-      "published": "2 weeks ago",
-      "text": "One of my goals for SNES is to acquire each of the games I had as a kid. I only had 12 or so. These were the last two I wanted to get. Score!",
-      "image": "https://yt3.ggpht.com/AkpgDtkpaE4RO3n8H3FIau44GfvVrFfOhJVAtsLqmmiHMSP78fAaIcmAmGsGDJ5h6IppsIf7omsJpg=s640-c-fcrop64=1,1fe40000e01bffff-rw-nd-v1",
-      "imageCount": 1,
-      "videoTitle": "",
-      "pollOptions": [],
-      "likes": "1"
     }
   ]
 }
