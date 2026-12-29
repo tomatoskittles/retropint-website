@@ -1,11 +1,11 @@
 {
   "channelUrl": "https://www.youtube.com/@retropint/posts",
-  "updatedAt": "2026-12-28T21:55:50Z",
+  "updatedAt": "2026-12-29T19:34:15Z",
   "posts": [
     {
       "id": "UgkxgF0bZfeA7Tj6XilDz7vRUyWOGI5TgI__",
       "url": "https://www.youtube.com/post/UgkxgF0bZfeA7Tj6XilDz7vRUyWOGI5TgI__",
-      "published": "21 hours ago (edited)",
+      "published": "1 day ago (edited)",
       "text": "Check out my latest live stream where I tested 9 different controllers with the Super NT+\n\nhttps://www.youtube.com/live/e9BakF-81TE\n\nWorked:\n- 8BitDo SN30 2.4ghz with SNES controller port dongle.\n- 8BitDo SN30 2.4ghz with Analogue Pocket Dock firmware flashed and no dongle.\n- Nintendo Switch Online (NSO) Official SNES Bluetooth controller.\n- 8BitDo SNES30 Bluetooth controller. Really old. This one seemed to have a bit more input lag than the others.\n- 8BitDo M30 Bluetooth (Saturn colour)\n- 8Bitdo Arcade Stick\n\nWorked with issues:\n- 8BitDo M30 (for Genesis Mini) with Analogue Pocket Dock firmware flashed and no dongle. This one did not have an 'R' button mapped.\n\nDid not work:\n- 8BitDo SN30 Pro Wired USB\n- iBuffalo Wired USB SNES style controller",
       "image": "",
       "imageCount": 0,
