@@ -1,22 +1,22 @@
 {
   "channelUrl": "https://www.youtube.com/@retropint/posts",
-  "updatedAt": "2026-12-29T19:34:15Z",
+  "updatedAt": "2026-12-30T23:35:36Z",
   "posts": [
     {
       "id": "UgkxgF0bZfeA7Tj6XilDz7vRUyWOGI5TgI__",
       "url": "https://www.youtube.com/post/UgkxgF0bZfeA7Tj6XilDz7vRUyWOGI5TgI__",
-      "published": "1 day ago (edited)",
+      "published": "2 days ago (edited)",
       "text": "Check out my latest live stream where I tested 9 different controllers with the Super NT+\n\nhttps://www.youtube.com/live/e9BakF-81TE\n\nWorked:\n- 8BitDo SN30 2.4ghz with SNES controller port dongle.\n- 8BitDo SN30 2.4ghz with Analogue Pocket Dock firmware flashed and no dongle.\n- Nintendo Switch Online (NSO) Official SNES Bluetooth controller.\n- 8BitDo SNES30 Bluetooth controller. Really old. This one seemed to have a bit more input lag than the others.\n- 8BitDo M30 Bluetooth (Saturn colour)\n- 8Bitdo Arcade Stick\n\nWorked with issues:\n- 8BitDo M30 (for Genesis Mini) with Analogue Pocket Dock firmware flashed and no dongle. This one did not have an 'R' button mapped.\n\nDid not work:\n- 8BitDo SN30 Pro Wired USB\n- iBuffalo Wired USB SNES style controller",
       "image": "",
       "imageCount": 0,
       "videoTitle": "",
       "pollOptions": [],
-      "likes": ""
+      "likes": "1"
     },
     {
       "id": "UgkxImzVIsvJmLlqz9E2I77fkIC_cBwrGCr5",
       "url": "https://www.youtube.com/post/UgkxImzVIsvJmLlqz9E2I77fkIC_cBwrGCr5",
-      "published": "12 days ago",
+      "published": "2 weeks ago",
       "text": "It's here! The Super NT+ Classic variant.",
       "image": "https://yt3.ggpht.com/tVyTZQbatwx9BW20HcWQLKTJ9O4_2iBSbJWL9ZKDvZ5iZRJBJFeq-2mb6AKRs5tskgjQs5zrnFtUdg=s640-c-fcrop64=1,21fa0000de05ffff-rw-nd-v1",
       "imageCount": 1,
@@ -38,7 +38,7 @@
     {
       "id": "UgkxSfdS10CKh9ebc7qh_Q0SbOZtNBNPcY6Y",
       "url": "https://www.youtube.com/post/UgkxSfdS10CKh9ebc7qh_Q0SbOZtNBNPcY6Y",
-      "published": "2 weeks ago",
+      "published": "3 weeks ago",
       "text": "The Super NT+ ships Dec 14th - Dec 19th. Don't forget that it runs Super Famicom Import games, too. Let's go!",
       "image": "https://yt3.ggpht.com/26Y2yJw7LchWstNvdvhJpn8W5QlOBr7sVSKajICXlTaJxYeN7SxMJoCEfd-GGUW4j_VqStBLnmub=s640-c-fcrop64=1,00001fe4ffffe01b-rw-nd-v1",
       "imageCount": 1,
